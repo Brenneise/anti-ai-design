@@ -1,0 +1,11 @@
+---
+description: Web UI work (pages, components, redesigns, visual fixes) that must not look AI-generated
+globs: **/*.html,**/*.css,**/*.scss,**/*.jsx,**/*.tsx,**/*.vue,**/*.svelte,**/*.astro
+alwaysApply: false
+---
+
+Before you design or change any web UI in this project, read `.cursor/anti-ai-design/SKILL.md` and follow it.
+
+- Propose four directions and a token plan first, and check them against the recognizable-tells table in SKILL.md.
+- Before handing off, count the tells on the rendered page at desktop and phone widths and run the critique loop in `.cursor/anti-ai-design/references/quality.md`.
+- Report each tell you found with a status: Fixed, Kept with reason, Not applicable or Not checked.
