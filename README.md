@@ -12,7 +12,14 @@ Same brief, word for word, two fresh Claude agents, HTML, CSS and SVG only. The 
 
 ## Install
 
-**Claude Code.** Copy the `anti-ai-design` folder to `~/.claude/skills/` (all projects) or to `.claude/skills/` in one project.
+**Claude Code.** Install it as a plugin:
+
+```
+/plugin marketplace add Brenneise/anti-ai-design
+/plugin install anti-ai-design@anti-ai-design
+```
+
+Or copy the `anti-ai-design` folder to `~/.claude/skills/` (all projects) or to `.claude/skills/` in one project.
 
 **Codex.** Copy the folder to `~/.codex/skills/` and add the lines from `install/AGENTS.md-snippet.md` to your `AGENTS.md`.
 
@@ -24,7 +31,7 @@ For the Russian edition, use `ru/anti-ai-design` instead.
 
 ## What's in Lite, what's in Pro
 
-| | Lite (this repo) | [Pro](https://brenneise.gumroad.com/l/anti-ai-design) |
+| | Lite (this repo) | [Pro](https://brenneise.gumroad.com/l/anti-ai-design?utm_source=github&utm_medium=readme&utm_campaign=launch) |
 | --- | --- | --- |
 | Workflow: references, four directions, token plan, critique loop | Yes | Yes |
 | Quality bar (`quality.md`) | Yes | Yes |

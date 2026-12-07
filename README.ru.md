@@ -12,7 +12,7 @@
 
 ## Установка
 
-**Claude Code.** Скопируй папку `ru/anti-ai-design` в `~/.claude/skills/` (для всех проектов) или в `.claude/skills/` одного проекта.
+**Claude Code.** Скопируй папку `ru/anti-ai-design` в `~/.claude/skills/` (для всех проектов) или в `.claude/skills/` одного проекта. Английскую версию можно поставить плагином: `/plugin marketplace add Brenneise/anti-ai-design`, затем `/plugin install anti-ai-design@anti-ai-design`.
 
 **Codex.** Скопируй папку в `~/.codex/skills/` и добавь строки из `install/AGENTS.md-snippet.md` в свой `AGENTS.md`.
 
@@ -22,7 +22,7 @@
 
 ## Что в Lite, что в Pro
 
-| | Lite (этот репозиторий) | [Pro](https://brenneise.gumroad.com/l/anti-ai-design) |
+| | Lite (этот репозиторий) | [Pro](https://brenneise.gumroad.com/l/anti-ai-design?utm_source=github&utm_medium=readme&utm_campaign=launch) |
 | --- | --- | --- |
 | Порядок работы: референсы, четыре направления, план токенов, цикл критики | Да | Да |
 | Планка качества (`quality.md`) | Да | Да |
