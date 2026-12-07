@@ -1,0 +1,13 @@
+{
+  "name": "anti-ai-design",
+  "description": "Anti-AI Design: an agent skill that keeps web UI from looking AI-generated",
+  "owner": { "name": "Brenneise" },
+  "plugins": [
+    {
+      "name": "anti-ai-design",
+      "source": "./",
+      "description": "Stops coding agents from shipping AI-slop web design: references and a visual idea first, the 19 recognizable tells with what to do instead, and a quality bar. Lite edition.",
+      "version": "3.1.0"
+    }
+  ]
+}

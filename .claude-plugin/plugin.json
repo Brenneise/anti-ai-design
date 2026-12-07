@@ -1,0 +1,10 @@
+{
+  "name": "anti-ai-design",
+  "description": "Stops coding agents from shipping AI-slop web design: references and a visual idea first, the 19 recognizable tells with what to do instead, and a quality bar. Lite edition.",
+  "version": "3.1.0",
+  "author": { "name": "Brenneise", "url": "https://github.com/Brenneise" },
+  "repository": "https://github.com/Brenneise/anti-ai-design",
+  "homepage": "https://github.com/Brenneise/anti-ai-design",
+  "license": "MIT",
+  "skills": ["./anti-ai-design"]
+}
